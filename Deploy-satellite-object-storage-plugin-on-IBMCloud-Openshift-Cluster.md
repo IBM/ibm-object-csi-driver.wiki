@@ -23,6 +23,7 @@ Images used
     1. k8s.gcr.io/sig-storage/csi-provisioner:v2.2.2
     2. k8s.gcr.io/sig-storage/csi-attacher:v3.2.1
     3. satellite-object-storage-plugin:v1.1.2  [ This can be build from code and tagged to any version ]
+    4. k8s.gcr.io/sig-storage/csi-node-driver-registrar:v2.2.0
 
 7. `docker login -u $(oc whoami) -p $(oc whoami -t) ${REGURL}`
 

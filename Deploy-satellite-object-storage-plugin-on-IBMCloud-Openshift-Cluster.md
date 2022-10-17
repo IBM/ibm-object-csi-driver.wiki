@@ -63,4 +63,6 @@ Images used
 
    ```
 
+Deployment files are attached below or can be seen [here](https://github.com/IBM/satellite-object-storage-plugin/tree/main/deploy) 
+
 [csi-object.zip](https://github.com/IBM/satellite-object-storage-plugin/files/9799343/csi-object.zip)

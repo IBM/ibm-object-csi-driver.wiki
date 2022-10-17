@@ -3,7 +3,7 @@
 1. Node details
 
 
-    ````
+    ```
     oc get nodes -o wide
     NAME          STATUS   ROLES           AGE   VERSION           INTERNAL-IP   EXTERNAL-IP   OS-IMAGE                               KERNEL-    VERSION                 CONTAINER-RUNTIME
     10.241.0.22   Ready    master,worker   39m   v1.24.0+3882f8f   10.241.0.22   10.241.0.22   Red Hat Enterprise Linux 8.6 (Ootpa)   4.18.0-    372.26.1.el8_6.x86_64   cri-o://1.24.2-7.rhaos4.11.gitca400e0.el8
